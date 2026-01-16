@@ -1,0 +1,322 @@
+[05-Nov-2021 13:33:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:33:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:33:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:34:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:35:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:35:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:35:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:35:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:36:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:36:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:38:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:38:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:38:50 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:38:58 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:38:58 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:39:03 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:39:18 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:39:18 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:39:46 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:40:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:40:33 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:41:15 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:41:15 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:41:16 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:41:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:41:21 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:41:32 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:44:59 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:44:59 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:45:07 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:45:07 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:48:18 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:48:18 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:50:43 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[05-Nov-2021 13:50:43 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail.php on line 81
+[05-Nov-2021 13:50:45 UTC] PHP Deprecated:  mysql_real_escape_string(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 3
+[05-Nov-2021 13:50:45 UTC] PHP Warning:  mysql_real_escape_string(): Access denied for user 'diablo'@'localhost' (using password: NO) in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 3
+[05-Nov-2021 13:50:45 UTC] PHP Warning:  mysql_real_escape_string(): A link to the server could not be established in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 3
+[10-Nov-2021 11:35:55 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 11:56:57 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:00:06 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:21:52 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:21:52 UTC] PHP Notice:  Undefined index: code in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 18
+[10-Nov-2021 12:22:25 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:22:25 UTC] PHP Notice:  Undefined index: code in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 18
+[10-Nov-2021 12:22:36 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:22:54 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:22:54 UTC] PHP Notice:  Undefined index: code in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 18
+[10-Nov-2021 12:26:36 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:26:36 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:27:11 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:27:11 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:27:13 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:28:10 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:30:02 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:32:24 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:32:25 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:33:57 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:35:08 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:35:08 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[10-Nov-2021 12:35:21 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:03:03 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:03:03 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:07:05 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:07:09 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:07:13 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[11-Nov-2021 06:07:20 UTC] PHP Deprecated:  mysql_connect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:10:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:10:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:11:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:14:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:14:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:15:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:22:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/getprogram.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:22:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/gettype.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:22:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:23:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:28:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:4
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 4
+[17-Nov-2021 06:29:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:4
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php(3): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 4
+[17-Nov-2021 06:32:01 UTC] PHP Warning:  mysqli_select_db() expects parameter 1 to be mysqli, string given in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 8
+[17-Nov-2021 06:32:01 UTC] PHP Warning:  mysqli_select_db() expects exactly 2 parameters, 1 given in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 10
+[17-Nov-2021 06:47:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 5
+[17-Nov-2021 06:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 5
+[17-Nov-2021 06:50:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 5
+[17-Nov-2021 07:00:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 5
+[17-Nov-2021 07:02:03 UTC] PHP Notice:  Undefined index: email in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 5
+[17-Nov-2021 07:02:03 UTC] PHP Notice:  Undefined index: password in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 6
+[17-Nov-2021 07:02:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/getprogram.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/getprogram.php on line 8
+[17-Nov-2021 07:02:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/gettype.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/gettype.php on line 8
+[17-Nov-2021 07:02:42 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, string given in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 14
+[18-Nov-2021 00:13:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/getprogram.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/getprogram.php on line 8
+[18-Nov-2021 00:13:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/gettype.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/gettype.php on line 8
+[18-Nov-2021 00:13:39 UTC] PHP Notice:  Undefined variable: mysqli in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:13:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:14:31 UTC] PHP Notice:  Undefined variable: mysqli in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:14:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:17:58 UTC] PHP Notice:  Undefined variable: mysqli in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:17:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkadminaccount.php on line 9
+[18-Nov-2021 00:18:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/getprogram.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/getprogram.php on line 8
+[18-Nov-2021 00:18:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/gettype.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/gettype.php on line 8
+[18-Nov-2021 00:18:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in /home/algsv9f99nrg/public_html/register/php/checkaccount.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/checkaccount.php on line 5
+[18-Nov-2021 00:18:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/getprogram.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/getprogram.php on line 8
+[18-Nov-2021 00:18:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_query() in /home/algsv9f99nrg/public_html/register/php/gettype.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/algsv9f99nrg/public_html/register/php/gettype.php on line 8
+[18-Nov-2021 03:57:06 UTC] PHP Notice:  Undefined variable: conn in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 03:57:06 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 05:28:53 UTC] PHP Notice:  Undefined variable: conn in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 05:28:53 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 05:31:28 UTC] PHP Notice:  Undefined variable: conn in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 05:31:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 40
+[18-Nov-2021 05:31:28 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 94
+[18-Nov-2021 05:35:00 UTC] PHP Warning:  mkdir(): File exists in /home/algsv9f99nrg/public_html/register/php/confirmemail_1.php on line 95
+[26-Nov-2021 10:41:14 UTC] PHP Notice:  Undefined index: username in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 5
+[26-Nov-2021 10:41:21 UTC] PHP Notice:  Undefined index: username in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 5
+[27-Nov-2021 15:30:54 UTC] PHP Notice:  Undefined index: username in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 5
+[06-Dec-2021 07:57:48 UTC] PHP Notice:  Undefined index: username in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 5
+[07-Jan-2022 22:36:50 UTC] PHP Notice:  Undefined index: username in /home/algsv9f99nrg/public_html/register/php/getsession.php on line 5

@@ -1,0 +1,60 @@
+[17-Nov-2021 06:05:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:05:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:06:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:08:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:08:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getsearchresult.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:09:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getbookdetails.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:09:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getrelatedbooks.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:10:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getrelatedbooks.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2
+[17-Nov-2021 06:10:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/algsv9f99nrg/public_html/db/databaseConnection.php:2
+Stack trace:
+#0 /home/algsv9f99nrg/public_html/search/php/getbookdetails.php(4): require_once()
+#1 {main}
+  thrown in /home/algsv9f99nrg/public_html/db/databaseConnection.php on line 2

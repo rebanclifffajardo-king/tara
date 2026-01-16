@@ -1,0 +1,26 @@
+[02-Aug-2020 01:26:55 UTC] PHP Notice:  Undefined index: emailTo in /home/dwxacptaz7ta/public_html/sendgrid/sendemailnotif.php on line 12
+[02-Aug-2020 01:26:55 UTC] PHP Notice:  Undefined index: htmlcontent in /home/dwxacptaz7ta/public_html/sendgrid/sendemailnotif.php on line 13
+[02-Aug-2020 01:26:55 UTC] PHP Notice:  Undefined index: subjectTitle in /home/dwxacptaz7ta/public_html/sendgrid/sendemailnotif.php on line 14
+[02-Aug-2020 01:26:55 UTC] PHP Notice:  Undefined index: name in /home/dwxacptaz7ta/public_html/sendgrid/sendemailnotif.php on line 15
+[06-May-2021 06:56:35 UTC] PHP Fatal error:  Uncaught SendGrid\Mail\TypeException:  must be valid and of type string. in /home/dwxacptaz7ta/public_html/sendgrid/vendor/sendgrid/sendgrid/lib/mail/EmailAddress.php:76
+Stack trace:
+#0 /home/dwxacptaz7ta/public_html/sendgrid/vendor/sendgrid/sendgrid/lib/mail/EmailAddress.php(51): SendGrid\Mail\EmailAddress->setEmailAddress('')
+#1 /home/dwxacptaz7ta/public_html/sendgrid/sendemailnotif.php(72): SendGrid\Mail\EmailAddress->__construct('', 'John Jefferson ...', Array)
+#2 {main}
+  thrown in /home/dwxacptaz7ta/public_html/sendgrid/vendor/sendgrid/sendgrid/lib/mail/EmailAddress.php on line 76
+[23-Nov-2021 04:00:10 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 66
+[23-Nov-2021 04:00:10 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 69
+[23-Nov-2021 04:00:10 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 70
+[27-Nov-2021 07:51:21 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 66
+[27-Nov-2021 07:51:21 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 69
+[27-Nov-2021 07:51:21 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 70
+[27-Nov-2021 08:03:50 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 66
+[27-Nov-2021 08:03:50 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 69
+[27-Nov-2021 08:03:50 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 70
+[27-Nov-2021 08:05:59 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 66
+[27-Nov-2021 08:05:59 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 69
+[27-Nov-2021 08:05:59 UTC] PHP Notice:  Undefined variable: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotifarchive.php on line 70
+[05-Jan-2022 10:26:21 UTC] PHP Notice:  Undefined index: emailTo in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotiftara.php on line 22
+[05-Jan-2022 10:26:21 UTC] PHP Notice:  Undefined index: subjectTitle in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotiftara.php on line 23
+[05-Jan-2022 10:26:21 UTC] PHP Notice:  Undefined index: name in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotiftara.php on line 24
+[05-Jan-2022 10:26:21 UTC] PHP Notice:  Undefined index: code in /home/algsv9f99nrg/public_html/sendgrid/sendemailnotiftara.php on line 25

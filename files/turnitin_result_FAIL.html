@@ -1,0 +1,348 @@
+
+    
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<meta http-equiv="X-UA-Compatible" content="IE=7" />
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="author" content="Turnitin, LLC" />
+    <meta name="keywords" content="" /> 
+    <meta name="description" content="" />
+    <meta name="viewport" content="width = initial-scale" />
+    <meta name="viewport" content="height = initial-scale" />
+    
+<title>Turnitin Originality Report</title>
+
+<base href="http://www.turnitin.com">
+<style type="text/css">
+	
+body	{
+	color: #000;
+	background: #ddd;
+	padding: 0;
+	border: 0;
+	font: 14px Arial, Verdana, sans-serif;
+	margin: 0;
+	text-align: center;
+	}
+	
+form	{
+	padding: 0;
+	margin: 0;
+	}
+	
+p	{
+	padding: .8em 1.5em;
+	margin: 0;
+	text-align: left;
+	}
+	
+img	{
+	border: 0;
+	padding: 0;
+	}
+
+div	{
+	padding: 0;
+	border: 0;
+	text-align: left;
+	}
+	
+strong	{
+	font-weight: bold;
+	}
+	
+h2	{
+	font-size: 15px;
+	margin: 20px 0 10px 20px;
+	}
+	
+a:link, a:visited	{
+	text-decoration: underline;
+	color: #00f;
+	}
+	
+a:hover, a:active	{
+	text-decoration: underline;
+	color: #888;
+	}
+	
+img#logo	{
+	float: right;
+	padding-right: 20px;
+	padding-top: 10px;
+	}
+	
+div#container	{
+	border: 1px solid #aaa;
+	width: 770px;
+	margin: 20px auto;
+	background: #fff;
+	padding: 10px 0;
+	}
+	
+div#top	{
+	background: #fff;
+	width: 7in;
+	margin: auto;
+	padding-bottom: 15px;
+	}
+	
+div#content	{
+	background: #fff;
+	}
+	
+#top p	{
+	padding: .3em 0 .3em 20px;
+	}
+
+#top span	{
+	padding-right: 35px;
+	}
+	
+#top p#orig	{
+	padding-top: 15px;
+	}
+	
+#orig span#score.red	{
+	border-right: 18px solid red;
+	padding: .2em .5em;
+	margin: 0 1em;
+	background: white;
+	border-top: 1px solid #888;
+	border-bottom: 1px solid #888;
+	border-left: 1px solid #888;
+	}
+	
+#orig span#score.orange	{
+	border-right: 18px solid orange;
+	padding: .2em .5em;
+	margin: 0 1em;
+	background: white;
+	border-top: 1px solid #888;
+	border-bottom: 1px solid #888;
+	border-left: 1px solid #888;
+	}
+	
+#orig span#score.yellow	{
+	border-right: 18px solid yellow;
+	padding: .2em .5em;
+	margin: 0 1em;
+	background: white;
+	border-top: 1px solid #888;
+	border-bottom: 1px solid #888;
+	border-left: 1px solid #888;
+	}
+	
+#orig span#score.green	{
+	border-right: 18px solid green;
+	padding: .2em .5em;
+	margin: 0 1em;
+	background: white;
+	border-top: 1px solid #888;
+	border-bottom: 1px solid #888;
+	border-left: 1px solid #888;
+	}
+	
+#orig span#score.blue	{
+	border-right: 18px solid blue;
+	padding: .2em .5em;
+	margin: 0 1em;
+	background: white;
+	border-top: 1px solid #888;
+	border-bottom: 1px solid #888;
+	border-left: 1px solid #888;
+	}
+	
+div.divider	{
+	width: 7in;
+	border: 1px dotted #888;
+	margin: auto;
+	padding: 4px 0 4px 10px;
+	font-weight: bold;
+	background: #ddd;
+	font-size: 15px;
+	}
+	
+div.links	{
+	width: 7in;
+	margin: auto;
+	}
+	
+.links div	{
+	padding: 15px 20px 15px 20px;
+	border-bottom: 1px dotted #888;
+	}
+	
+.links div#last	{
+	padding: 15px 20px 20px 20px;
+	border-bottom: 0;
+	}
+	
+div.number	{
+	float: right;
+	background: white;
+	border: 1px solid #888;
+	margin: 0 0 0 20px;
+	padding: .1em .5em;
+	text-align: center;
+	color: black;
+	font-weight: bold;
+	font-size: 15px;
+	line-height: 20px;
+	}
+	
+div.number-l	{
+	float: left;
+	background: white;
+	border: 1px solid #888;
+	margin: 6px 16px 10px 0;
+	padding: .1em .5em;
+	text-align: center;
+	color: black;
+	font-weight: bold;
+	font-size: 15px;
+	line-height: 20px;
+	}
+	
+.links div p	{
+	padding: .2em 1.5em .4em 0;
+	}
+	
+.links div p#mess	{
+	padding: .2em 1.5em 0 0;
+	}
+	
+div#body	{
+	line-height: 1.5em;
+	width: 7in;
+	margin: auto;
+	padding-bottom: 20px;
+	}
+	
+#body p	{
+	color: #555;
+	padding-top: 30px;
+	line-height: 20px;
+	}
+
+	
+#body a	{
+	display: block;
+	color: #D10A0A;
+	margin: 1em 3em;
+	background-repeat: no-repeat;
+	background-position: top right;
+	padding: 1em 1em;
+	border: 1px dotted #888;
+	font-weight: bold;
+	font-size: 15px;
+	text-decoration: none;
+	line-height: 26px;
+	background: #FFFFE5;
+	}
+
+#body span	{
+	color: #555;
+	font-weight: normal;
+	font-size: 14px;
+	}
+
+#body span.number	{
+	display: block;
+	float: right;
+	color: #000;
+	font-weight: normal;
+	border: 1px solid #888;
+	padding: 0 6px;
+	font-weight: bold;
+	margin-left: 15px;
+	font-size: .9em;
+	background: #fff;
+	}
+	
+#actions	{
+	display: none;
+	}
+
+</style>
+
+
+
+</head>
+
+<body id="or_print_report">
+
+
+<div id="container">
+
+<div id="top">
+    <div id="content">
+        <!-- ######### Top Body  ##########################--> 
+        <div id="top_body">
+            <p id="title">
+            <img src="/r/build/images/b3964fd7e38c8fcbb8bfbf2efc1f0635cb_turnitin_logo.gif" id="logo" width="60">
+            Turnitin Originality Report
+            </p>
+                <div class="general_info">
+                    <p>
+                        <span>Research Topic Essays</span>
+                        
+                        by Zoida Clara Yamba
+                        
+                    </p>
+                    <p>
+                        From Project Study Topic Essays (MENG 505 - MERE 9001)
+                    </p>
+                    <ul>
+                        <li>Processed on 04-Jan-2021 16:56 PST</li>
+                        <li>ID: 1482871296</li>
+                        <li>Word Count: 930</li>
+                    </ul>
+                </div>
+                <div class="similarity_box">
+                    <div class="overall_similarity">
+                        <div class="color_box blue">&nbsp;</div>
+                        <div class="similarity_title">Similarity Index</div>
+                        <div class="similarity_percent">89.23%</div>
+                    </div>
+                    <div class="similarity_by_source">
+                        <div class="similarity_title">Similarity by Source</div>
+                        <dl>
+                            <dt>Internet&nbsp;Sources:</dt>
+                            <dd>0%</dd>
+                            <div class="clear"></div>
+                            <dt>Publications:</dt>
+                            <dd>0%</dd>
+                            <div class="clear"></div>
+                            <dt>Student&nbsp;Papers:</dt>
+                            <dd>0%</dd>
+                            <div class="clear"></div>
+                        </dl>
+                    </div>
+                </div>
+                <div class="clear"></div>
+                                 
+        </div>
+        <!-- ######### END Top Body  ##########################--> 
+    </div>
+</div>
+
+<div class="divider">sources:</div>
+
+<div class="links">
+
+	<div><p id="mess">There are no matching sources for this report.</p></div>
+
+
+</div>
+
+
+
+<div class="divider">paper text:</div>
+<div id="body">
+ZOIDA CLARA L. YAMBA MENG 505 Topic 1: Water Level Monitoring and Scheduling System for Ricefield Irrigation of Tuganay , Carmen , Davao del Norte Agriculture is an indispensable component in any civilization. Agriculture provides us with the very foundation of living-the food we eat.With the present downturn of economy brought about by the Covid-19 pandemic , food security is a must . Thus , the emphasis is on the need to strengthen the agriculture sector. In the recent years , nations such as Japan , US and India have integrated technology in their agricultural practices. Such technology includes smart sensing, mobile applications and automated monitoring. This integration has made farming more effective. In the Philippines , agriculture contributes to 9.8 percent of our gross domestic product in contrast to 8.6 share last year. This growth has been attributed particularly to the contribution of rice industry which has grown by 15.7%. Davao del Norte in itself had yielded 25,545 metric tons of rice in 2019. The towns of Asuncion and Carmen are aiming to contribute for rice sufficiency in the entire region. One of the most important factors in growing rice is water irrigation. Rice plants are grown in paddies such as those of Brgy. Tuganay , Carmen . This community however has experienced that there are times when water level is insufficient to irrigate their fields. Thus , there is a need to monitor water level in the irrigation canals as well as update the farmers of their irrigation schedules. At present , the National Irrigation Administration-Carmen has been monitoring the irrigations manually. There are instances and possibilities in this methodology that the water level may be irregularly monitored and irrigation schedules can be missed. Having a remote water level monitoring system in the irrigation canals can help the NIA take course of action effectively whether to increase water volume from the source or not ; and thus, lessen labour extensive site inspection. Moreover , farmers can greatly benefit from having an updated irrigation schedules. ZOIDA CLARA L. YAMBA MENG 505 Topic 2: Faculty Management System for the Department of Engineering Education, UM-Tagum This present pandemic has heightened the awareness of the importance of technology in education.Instruction delivery evolved suddenly and schools that are technologically ready are in advantage. From physical interactions , schools are evolving into virtual classrooms . This is the most common picture of technological advancement in education. However , technology integration in education sector is not limited only to instructional support for students. Technology can also be diffused with administrative functions. In higher institutions such as the University of Mindanao ,faculty members often worked in per hour/per unit basis, depending upon their profiles of expertise. Faculty loading must be aligned with the institution’s standards such as ISO 9001 for quality management. At present , this allocation process is manually done by program heads which can be labor extensive and may be subjected to human error. To add to the complexity of the job , the heads must also consider aligning the allocation with the curriculum as well as the faculty profiles. There are also instances of unavailability of faculty during research activities and industry immersions hence the need for substitute teachers. These considerations may cause time and load conflict among faculty members. With this , it is important to allocate workload clearly and consistently across the department. In this way , the institution can optimize their human resources and ensure that their faculty and staff are working according to their paid hours. Thus , there is a need to develop a faculty management system that can allocate workload effectively considering the operating procedures. Faculty management system can benefit the institution with the ease of assigning workloads and optimizing staff duties. Moreover , teachers can effectively plan their time and access conflict-free schedules. Also , teachers can notify their heads easily in cases where swapping and substitution is inevitable. ZOIDA CLARA L. YAMBA MENG 505 Topic 3: Flood Monitoring and Alerting System for San Miguel, Tagum City Flood control measures such as early warning proved to be helpful in minimizing losses of lives and properties. Devastations caused by floods affect every individual in the community. In the Philippines which has been situated near large bodies of water , an average of 20 typhoons came every year. These occurrences caused a lot of floods in low-lying areas. Though typhoons’track are often heading towards Luzon , there are instances when Mindanao , and Tagum in particular , is not spared , for instance , during the onslaught of Typhoon Pablo.Moreover , Tagum City belongs to the Type IV climate category and thus , rain is inevitable. In terms of average annual rainfall , Tagum City has high precipitation at 169.60 mm. Usually , this high precipitation often occurring during November to January causes the Tagum-Liboganon River to overflow. In fact , 15 out of 23 barangays were flooded because of tail end of a cold front in 2019. The barangay which experienced more damage and more flooding occurrences is Brgy. San Miguel since it is situated near the Liboganon River. With the present technology such as satellite imaging , we are able to monitor weather conditions. However , at ground - level , we need to have a real -time data of the flooding that may happen as an effect of conditions. To answer the need , there must be an information technology infrastructure that can collect data as well as alert the stakeholders of the present situation in their area of residence. With network of sensors , these real-time monitoring can be achieved. Thus , having a flood monitoring system that will alert the residence of Brgy. San Miguel is valuable and vital to mitigate possible destructions caused by flooding. 
+</div>
+</div>
+</body>
+</html>
